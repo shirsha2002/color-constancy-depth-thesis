@@ -1,0 +1,21 @@
+READY TO SPEAK SCRIPT
+Shirsha Mitra - Student ID 2023521460130
+Six slides. Rehearse to finish within three minutes, including pauses and animation clicks.
+
+Slide 1 - Introduction (target 18 seconds)
+Good afternoon, teachers. I am Shirsha Mitra. My current research studies depth-reliability-aware fusion for point cloud color constancy. The aim is to estimate illumination color while reducing the influence of unreliable depth.
+
+Slide 2 - Work completed (target 27 seconds)
+I began with depth prototypes and stereo tests under changing light. I then reproduced PCCC with forty-eight models on three datasets, using Modal GPUs and ten thousand epochs per model. After a nine-model depth-format study, I implemented the fusion model and completed an audited twenty-one-model pilot on my local Intel GPU.
+
+Slide 3 - Evidence for depth (target 30 seconds)
+The earlier study showed a depth benefit on ETH3D: zero point nine eight degrees with real geometry, compared with one point three one using flat geometry. Here, lower angular error means more accurate illumination estimation. The other datasets were inconclusive, and damaged depth could increase error. This motivated my question: can a gate control how much geometry the model uses?
+
+Slide 4 - Fusion method (target 37 seconds)
+The input contains two hundred and fifty-six points with RGB and XYZ. Separate branches extract color and geometry features. A gate uses depth validity, valid fraction and neighbor disagreement to weight geometry before fusion. This allows the geometry contribution to vary across points. The output is one global illumination color. Gate inputs exclude target illuminants, test errors and damage labels. However, training still uses illuminant labels through the loss.
+
+Slide 5 - Pilot results (target 40 seconds)
+The ETH3D pilot compared seven conditions across three folds, giving twenty-one models trained for one hundred epochs. On clean inputs, the gate scored two point five seven degrees, mask fusion two point five nine, and PCCC two point three two. Lower is better. Both gate-versus-mask intervals, for clean and damaged inputs, include zero, so improvement is not established. All forty-two checkpoints passed audit. This pilot uses a different protocol from the earlier study.
+
+Slide 6 - Next steps (target 25 seconds)
+Next, I will test stronger controls, longer training and repeated seeds, followed by rendered scenes and additional real data. My current output is illumination color, not a depth map. I will confirm with my supervisor how this module fits the registered monocular depth thesis. Thank you.

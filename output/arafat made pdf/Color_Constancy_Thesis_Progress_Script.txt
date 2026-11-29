@@ -1,0 +1,20 @@
+THREE MINUTE SCRIPT, THESIS PROGRESS (target 180 seconds, rehearse aloud)
+
+Slide 1, Start (15 s)
+Good afternoon. I am Shirsha Mitra. Under my registered title, I am studying depth reliability aware fusion for point cloud color constancy. My current model estimates the light color from RGB and depth.
+
+Slide 2, Progress (30 s)
+I began with depth prototypes and stereo tests under changing light. Then I reproduced PCCC with 48 models on three datasets. A depth format test with 9 models did not establish a benefit. I then built the gated fusion model, and on 23 November finished and audited a 21 model pilot.
+
+Slide 3, Evidence (30 s)
+Real geometry helped clearly on ETH3D, 0.98 against 1.31 degrees. The other two datasets showed no clear benefit. Damaged depth can also hurt a clean trained model. So can the model control how much geometry it uses?
+
+Slide 4, Method (35 s)
+I built separate color and geometry branches. A gate reads missing depth and neighbor disagreement, then weights the geometry features. The network outputs one global light color. The gate never sees labels, test errors or the damage type.
+
+Slide 5, Results (40 s)
+The ETH3D pilot ran 21 models for 100 epochs over three folds. The gate scored about 2.57 degrees, mask fusion 2.59 and original PCCC 2.32. Both intervals for gate minus mask include zero. So no improvement is established. This is preliminary evidence that guides the next step.
+
+Slide 6, Next (30 s)
+Next I will add stronger controls, longer runs with repeated seeds, and rendered and additional real scenes. I also need your decision. The model outputs a light color, not a depth map. How should it connect to the registered monocular depth title? Thank you.
+

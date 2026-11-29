@@ -1,0 +1,21 @@
+READY TO SPEAK SCRIPT
+Shirsha Mitra - Student ID 2023521460130
+Six slides. Target about 2 minutes 48 seconds plus pauses and animation clicks.
+
+Slide 1 - Introduction (target 18 seconds)
+Good afternoon, teachers. I am Shirsha Mitra. My current research studies how to use depth reliability to improve point cloud color constancy. The model estimates the color of the scene's illumination.
+
+Slide 2 - Work completed (target 25 seconds)
+I began with depth prototypes and stereo tests under changing light. I then trained forty-eight PCCC models on Modal GPUs using three datasets and ten thousand epochs. After a nine-model depth-format study, I built the fusion model and completed an audited twenty-one-model pilot on my local Intel GPU.
+
+Slide 3 - Evidence for depth (target 27 seconds)
+The earlier study showed a depth benefit on ETH3D: zero point nine eight degrees with real geometry, compared with one point three one using flat geometry. The other datasets were inconclusive. Damaged depth can also increase error. This motivated a gate that controls the geometry contribution.
+
+Slide 4 - Fusion method (target 35 seconds)
+The model takes two hundred and fifty-six points, each containing RGB and XYZ. Separate branches process color and geometry. A gate uses depth validity, valid fraction and neighbor disagreement to weight geometry before fusion. The output is one global light color. Gate inputs exclude target illuminants, test errors and damage labels. Training still uses illuminant labels through the loss.
+
+Slide 5 - Pilot results (target 38 seconds)
+The new ETH3D pilot used twenty-one models, three folds and one hundred epochs. On clean inputs, the gate scored two point five seven degrees, mask fusion two point five nine, and PCCC two point three two. The gate-versus-mask intervals for clean and damaged inputs both include zero, so improvement is not established. This pilot uses a different training budget and protocol from the earlier study.
+
+Slide 6 - Next steps (target 25 seconds)
+Next, I will add stronger controls, longer runs and repeated seeds, then evaluate rendered scenes and additional real data. My current output is a light color, not a depth map. I will confirm with my supervisor how this module fits the registered monocular depth thesis. Thank you.

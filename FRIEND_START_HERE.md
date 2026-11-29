@@ -1,24 +1,26 @@
 # Thesis presentation materials
 
-Updated 24 November 2026. This guide is for preparing Shirsha Mitra's proposal
-presentation on 25 November. The main talk is three minutes, followed by about
-two minutes of questions.
+Updated 29 November 2026. Shirsha Mitra reports that the proposal presentation
+is complete. This guide identifies the latest six-slide presentation, its
+expanded speaking script, earlier versions, reports and experiment evidence.
+The presentation limit was three minutes, followed by about two minutes of questions.
 
 ## Download
 
-- [Presentation materials ZIP](output/defense_2026_11_25/Presentation_Materials_Public.zip)
+- [Current presentation and research materials ZIP](output/defense_2026_11_25/Thesis_Materials_Public_2026_11_29.zip)
 - [Entire repository ZIP](https://github.com/shirsha2002/color-constancy-depth-thesis/archive/refs/heads/main.zip)
 - [Study checkpoints and training records](https://github.com/shirsha2002/color-constancy-depth-thesis/releases/tag/thesis-handoff-2026-11-24)
+- [Earlier 24 November presentation package](output/defense_2026_11_25/Presentation_Materials_Public.zip)
 
 ## Open these files first
 
-1. [Current PowerPoint](output/defense_2026_11_25/Shirsha_Mitra_Proposal_Defense_2026.pptx)
+1. [Current six-slide PowerPoint with restored expanded Notes](<output/arafat made pdf/Color_Constancy_Thesis_Progress_Expanded_Notes_Restored.pptx>) and [expanded Word script](<output/arafat made pdf/Color_Constancy_Thesis_Progress_Speaking_Script_Expanded.docx>)
 2. [Illustrated four-page proposal PDF](output/defense_2026_11_25/Shirsha_Mitra_Proposal_Report_With_Experiments.pdf)
 3. [Editable proposal Word file](output/defense_2026_11_25/Shirsha_Mitra_Proposal_Report_With_Experiments.docx)
-4. [Timed script with Bengali explanation](output/defense_2026_11_25/Three_Minute_Script_English_and_Bengali.txt)
+4. [Current expanded script in plain text](<output/arafat made pdf/Color_Constancy_Thesis_Progress_Script_Expanded.txt>) and [earlier script with Bengali explanation](output/defense_2026_11_25/Three_Minute_Script_English_and_Bengali.txt)
 5. [English and Bengali defense questions](output/defense_2026_11_25/Defense_QA_English_and_Bengali.txt)
 6. [Four scientific figures](output/defense_2026_11_25/figures)
-7. [Slide previews](output/defense_2026_11_25/slide_previews)
+7. [Current six-slide previews](<output/arafat made pdf/slide_previews>) and [presentation version guide](<output/arafat made pdf/README.md>)
 8. [Official Tables 1 to 3](<output/proposal_submission/2023521460130_Shirsha Mitra_Proposal Report Table1_3.pdf>)
 
 The official form is unsigned. Table 2, meeting records, supervisor assessment,
@@ -27,9 +29,16 @@ the form as an approved or submitted document.
 
 ## Presentation structure
 
-Use five main slides: question, prior evidence, proposed method, current pilot
-results, and next experiments. Slides 6 and 7 are backups. The existing script
-allocates 20, 35, 40, 55 and 30 seconds. Rehearse aloud with a timer.
+The current deck has six main slides: introduction, work completed, evidence
+for depth, fusion method, pilot results and next steps. Its expanded script has
+331 words. Timings are rehearsal targets; include pauses and animation clicks
+when checking the three-minute limit. The earlier deck has five main slides and
+two backups; its slide numbering should not be used for the current script.
+
+The saved `Expanded_With_Notes` file had empty notes when checked on 29 November.
+It is preserved. Use `Expanded_Notes_Restored` for the copy with all six scripts.
+Only its note XML parts differ from the saved deck; slides, animation and media
+are unchanged. Native PowerPoint verified all six scripts and 131 animation effects.
 
 Keep the registered title until the supervisor approves a change:
 **Design and Implementation of a Color-Constancy-Assisted Monocular Depth

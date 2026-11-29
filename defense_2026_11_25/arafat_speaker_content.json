@@ -1,0 +1,47 @@
+{
+  "title": "Color constancy thesis presentation script",
+  "slides": [
+    {
+      "number": 1,
+      "heading": "Introduction",
+      "seconds": 18,
+      "script": "Good afternoon, teachers. I am Shirsha Mitra. My current research studies depth-reliability-aware fusion for point cloud color constancy. The aim is to estimate illumination color while reducing the influence of unreliable depth.",
+      "cue": "Begin after the title appears. Keep the existing animation clicks."
+    },
+    {
+      "number": 2,
+      "heading": "Work completed",
+      "seconds": 27,
+      "script": "I began with depth prototypes and stereo tests under changing light. I then reproduced PCCC with forty-eight models on three datasets, using Modal GPUs and ten thousand epochs per model. After a nine-model depth-format study, I implemented the fusion model and completed an audited twenty-one-model pilot on my local Intel GPU.",
+      "cue": "Summarize the timeline rather than reading every date. The 48-model Modal study and the 21-model local pilot are separate."
+    },
+    {
+      "number": 3,
+      "heading": "Evidence for depth",
+      "seconds": 30,
+      "script": "The earlier study showed a depth benefit on ETH3D: zero point nine eight degrees with real geometry, compared with one point three one using flat geometry. Here, lower angular error means more accurate illumination estimation. The other datasets were inconclusive, and damaged depth could increase error. This motivated my question: can a gate control how much geometry the model uses?",
+      "cue": "Point to ETH3D first, then the damaged-depth panel. These are earlier full-budget results. The point clouds on this slide are illustrations, not original scene photographs."
+    },
+    {
+      "number": 4,
+      "heading": "Fusion method",
+      "seconds": 37,
+      "script": "The input contains two hundred and fifty-six points with RGB and XYZ. Separate branches extract color and geometry features. A gate uses depth validity, valid fraction and neighbor disagreement to weight geometry before fusion. This allows the geometry contribution to vary across points. The output is one global illumination color. Gate inputs exclude target illuminants, test errors and damage labels. However, training still uses illuminant labels through the loss.",
+      "cue": "Explain the gate when the diagram is visible. Input restrictions do not mean that training is unsupervised. The cues are not calibrated reliability probabilities."
+    },
+    {
+      "number": 5,
+      "heading": "Pilot results",
+      "seconds": 40,
+      "script": "The ETH3D pilot compared seven conditions across three folds, giving twenty-one models trained for one hundred epochs. On clean inputs, the gate scored two point five seven degrees, mask fusion two point five nine, and PCCC two point three two. Lower is better. Both gate-versus-mask intervals, for clean and damaged inputs, include zero, so improvement is not established. All forty-two checkpoints passed audit. This pilot uses a different protocol from the earlier study.",
+      "cue": "Lower angular error is better. The damaged endpoint averages four synthetic damage conditions. The intervals condition on these captures and models, not repeated seeds or independent rooms. PCCC has different capacity; mask fusion is the primary gate control."
+    },
+    {
+      "number": 6,
+      "heading": "Next steps",
+      "seconds": 25,
+      "script": "Next, I will test stronger controls, longer training and repeated seeds, followed by rendered scenes and additional real data. My current output is illumination color, not a depth map. I will confirm with my supervisor how this module fits the registered monocular depth thesis. Thank you.",
+      "cue": "End with the planned work. Keep the registered title until the supervisor approves any change. Rendered-scene and additional-real-data experiments are future work."
+    }
+  ]
+}

@@ -31,3 +31,7 @@
 /phase7_depth_format/snapshots/run_modal_v1.py whitespace=trailing-space,space-before-tab,cr-at-eol,-blank-at-eof
 /phase8_eth3d_scale/PROTOCOL.md whitespace=trailing-space,space-before-tab,cr-at-eol,-blank-at-eof
 /phase8_eth3d_scale/prepare.py whitespace=trailing-space,space-before-tab,cr-at-eol,-blank-at-eof
+# Preserve supplied presentation artifacts and their published checksum inventory.
+"/output/arafat made pdf/**" -text whitespace=trailing-space,space-before-tab,cr-at-eol
+"/output/arafat made pdf/Color_Constancy_Thesis_Progress_Script.txt" whitespace=trailing-space,space-before-tab,cr-at-eol,-blank-at-eof
+/output/defense_2026_11_25/Latest_Public_File_Hashes_2026_11_29.json -text whitespace=trailing-space,space-before-tab,cr-at-eol

@@ -5,15 +5,28 @@ Sichuan University.
 
 ## Download the latest thesis and presentation files
 
-Updated 24 November 2026. Start with the [friend's presentation guide](FRIEND_START_HERE.md).
+Updated 29 November 2026. Start with the [file and presentation guide](FRIEND_START_HERE.md).
 
-- [Download the public presentation materials ZIP](output/defense_2026_11_25/Presentation_Materials_Public.zip)
-- [Editable PowerPoint](output/defense_2026_11_25/Shirsha_Mitra_Proposal_Defense_2026.pptx)
+- [Download the current presentation and research materials ZIP](output/defense_2026_11_25/Thesis_Materials_Public_2026_11_29.zip)
+- [Current six-slide PowerPoint with restored expanded speaker notes](<output/arafat made pdf/Color_Constancy_Thesis_Progress_Expanded_Notes_Restored.pptx>)
+- [Expanded speaking script in Word](<output/arafat made pdf/Color_Constancy_Thesis_Progress_Speaking_Script_Expanded.docx>) / [plain text](<output/arafat made pdf/Color_Constancy_Thesis_Progress_Script_Expanded.txt>)
+- [Original, revised and saved presentation versions](<output/arafat made pdf/README.md>) / [current slide previews](<output/arafat made pdf/slide_previews>)
 - [Illustrated proposal PDF](output/defense_2026_11_25/Shirsha_Mitra_Proposal_Report_With_Experiments.pdf)
 - [Editable Word report](output/defense_2026_11_25/Shirsha_Mitra_Proposal_Report_With_Experiments.docx)
 - [Official Tables 1 to 3 unsigned draft](<output/proposal_submission/2023521460130_Shirsha Mitra_Proposal Report Table1_3.pdf>)
 - [Experimental figures](output/defense_2026_11_25/figures) and [slide previews](output/defense_2026_11_25/slide_previews)
 - [Training checkpoints and records](https://github.com/shirsha2002/color-constancy-depth-thesis/releases/tag/thesis-handoff-2026-11-24)
+
+The student reports the proposal presentation is complete. The latest saved
+expanded deck had empty notes; a separate copy restores all six scripts while
+preserving every slide, animation and other non-note package part. Its 131
+animation effects and notes were checked in native PowerPoint. The supplied
+presentation versions are retained. This publication adds presentation material,
+not new training results or a claim of supervisor approval.
+
+The [earlier five-main-slide deck with two backups](output/defense_2026_11_25/Shirsha_Mitra_Proposal_Defense_2026.pptx)
+and [24 November public package](output/defense_2026_11_25/Presentation_Materials_Public.zip)
+remain available as earlier versions.
 
 The written report has four pages, four experimental figures and six tables.
 The official form retains seven template pages and appends three pages of
@@ -31,8 +44,8 @@ Modal training was used. This is a reduced development pilot, not full-budget
 or independent scene-level validation.
 
 The [defense folder](output/defense_2026_11_25/START_HERE.txt) contains the
-five-main-slide presentation, two backups, written proposal, speaking script
-and English/Bengali questions for 25 November. Student and supervisor details have
+written proposal, earlier presentation and English/Bengali questions. The latest
+six-slide deck and expanded script are linked above. Student and supervisor details have
 been filled from the student's information; formal title/scope alignment and the
 supervisor-owned form sections still require supervisor confirmation.
 
