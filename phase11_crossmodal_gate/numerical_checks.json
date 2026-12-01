@@ -1,0 +1,81 @@
+{
+  "status": "RECORDED",
+  "post_hoc_diagnostic": true,
+  "outer_test_scored": false,
+  "source_sha256": "6ccb89910d92514a03aab7aeb40cbf6eace7496d8e91bf5b3a0fd6dd176eb0ce",
+  "rows": [
+    {
+      "fold": 0,
+      "subset": "training",
+      "transformation": "rgb_gain_2",
+      "validity_changed": 0,
+      "mean_rgb_cue_abs_change": 0.0,
+      "max_rgb_cue_abs_change": 0.0
+    },
+    {
+      "fold": 0,
+      "subset": "training",
+      "transformation": "xyz_scale_2",
+      "validity_changed": 1,
+      "mean_rgb_cue_abs_change": 1.1743890354409814e-05,
+      "max_rgb_cue_abs_change": 0.033590167760849
+    },
+    {
+      "fold": 0,
+      "subset": "training",
+      "transformation": "xyz_scale_half",
+      "validity_changed": 1,
+      "mean_rgb_cue_abs_change": 4.808191533811623e-06,
+      "max_rgb_cue_abs_change": 0.005342379212379456
+    },
+    {
+      "fold": 1,
+      "subset": "training",
+      "transformation": "rgb_gain_2",
+      "validity_changed": 0,
+      "mean_rgb_cue_abs_change": 0.0,
+      "max_rgb_cue_abs_change": 0.0
+    },
+    {
+      "fold": 1,
+      "subset": "training",
+      "transformation": "xyz_scale_2",
+      "validity_changed": 1,
+      "mean_rgb_cue_abs_change": 1.1410730621719267e-05,
+      "max_rgb_cue_abs_change": 0.033590167760849
+    },
+    {
+      "fold": 1,
+      "subset": "training",
+      "transformation": "xyz_scale_half",
+      "validity_changed": 1,
+      "mean_rgb_cue_abs_change": 4.671746864914894e-06,
+      "max_rgb_cue_abs_change": 0.005342379212379456
+    },
+    {
+      "fold": 2,
+      "subset": "training",
+      "transformation": "rgb_gain_2",
+      "validity_changed": 0,
+      "mean_rgb_cue_abs_change": 0.0,
+      "max_rgb_cue_abs_change": 0.0
+    },
+    {
+      "fold": 2,
+      "subset": "training",
+      "transformation": "xyz_scale_2",
+      "validity_changed": 0,
+      "mean_rgb_cue_abs_change": 0.0,
+      "max_rgb_cue_abs_change": 0.0
+    },
+    {
+      "fold": 2,
+      "subset": "training",
+      "transformation": "xyz_scale_half",
+      "validity_changed": 0,
+      "mean_rgb_cue_abs_change": 0.0,
+      "max_rgb_cue_abs_change": 0.0
+    }
+  ],
+  "interpretation": "Power-of-two coordinate/RGB scaling checks the new appearance-cue implementation on training inputs. This is not a general invariance guarantee or a model-accuracy result; arbitrary scaling and neighborhood ties may have different numerical behavior."
+}

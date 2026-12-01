@@ -1,0 +1,13 @@
+Professor, I have completed another local-GPU pilot to test the next step of the depth-reliability fusion idea. I added RGB-neighborhood cues to the geometry gate and compared local cues with scene-wide RGB context and the geometry-only gate. All nine models used the three official ETH3D folds, 100 epochs and matched training seeds and damage streams. No Modal or new dataset was needed.
+
+The clean test errors were 2.4928 degrees for local RGB cues, 2.4980 for global RGB cues and 2.4924 for geometry only. The local-versus-global difference was -0.0052 degrees on clean inputs and -0.0037 on averaged damaged inputs. Both conditional 95% intervals include zero, so I cannot claim an accuracy improvement. All six declared comparisons are reported. These are development results on previously inspected captures with one seed per fold, not an independent final evaluation.
+
+The added cues make the gate respond to RGB/XYZ correspondence changes, but the response is small and does not establish correct depth-quality estimation. Reflectance boundaries and coordinate-scale sensitivity are also limitations. All 18 checkpoints and 5,850 prediction scores passed verification; I have included the code, tables, graphs and models on GitHub.
+
+My next step is to test the quality cues on controlled training/validation examples with known faults before committing to longer matched runs and repeated seeds. After that, I plan independent rendered scenes with known illumination and suitable real data. Simply downloading more images without illumination references would not solve the evaluation problem.
+
+Could you advise whether our next milestone should first demonstrate reliable fault detection, followed by illuminant improvement, and how you would like this module connected to the registered monocular-depth thesis? The current output is illumination RGB, not a depth map.
+
+Results: https://github.com/shirsha2002/color-constancy-depth-thesis/blob/main/phase11_crossmodal_gate/RESULTS.md
+
+Shirsha Mitra

@@ -3,7 +3,30 @@
 Undergraduate thesis project by **Shirsha Mitra**, student ID **2023521460130**,
 Sichuan University.
 
-## Latest research follow-up 1 December 2026
+## Latest cross-modal cue experiment, 1 December 2026
+
+The [cross-modal cue pilot](phase11_crossmodal_gate/RESULTS.md) completed nine
+new local-Intel-GPU models: three gate variants across all three ETH3D folds,
+100 epochs each. Fixed-final clean errors were 2.4924 degrees for geometry-only,
+2.4980 for global RGB cues and 2.4928 for local RGB cues. Both primary
+local-versus-global intervals include zero, as do the four secondary intervals.
+An accuracy benefit is not established.
+
+Global and local RGB gates share capacity, initialization and training streams.
+Their gates respond to correspondence changes, but this is not proof of correct
+depth-quality estimation. This is development on previously inspected captures,
+with one seed per fold. It does not establish independent-scene generalization,
+method novelty or monocular-depth improvement.
+
+[Independent verification](phase11_crossmodal_gate/independent_verification.json)
+checked 18 checkpoints, reproduced 1170 clean predictions exactly and
+recomputed all 5850 test-error scores. The
+[model and training-record ZIP](phase11_crossmodal_gate/artifacts/Phase11_Crossmodal_Gate_Models.zip)
+contains all nine new runs. No new dataset, Modal allocation or external server
+was used. Read the [next milestone](phase11_crossmodal_gate/NEXT_STEPS.md) and
+[supervisor message draft](phase11_crossmodal_gate/QQ_Update_English.txt).
+
+## Earlier gate-control follow-up, 1 December 2026
 
 The [gate-control extension](phase10_gate_controls/RESULTS.md) completed four
 additional local-Intel-GPU runs: three 100-epoch scalar-gate controls and one

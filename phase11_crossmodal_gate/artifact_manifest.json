@@ -1,0 +1,235 @@
+{
+  "models": 9,
+  "checkpoints": 18,
+  "training_files": 45,
+  "archive": "phase11_crossmodal_gate/artifacts/Phase11_Crossmodal_Gate_Models.zip",
+  "bytes": 2373704,
+  "sha256": "4c3c7488599b007038664b973016733d0ba39aad24393997faaa2ce016f4fc20",
+  "files": [
+    {
+      "path": "phase11_crossmodal_gate/runs/geometry/fold0/complete.json",
+      "bytes": 452,
+      "sha256": "75f7e2d66e76bc5e12bc8101f4fc5641895af3b8a0edfe907b62414ff4ae3689"
+    },
+    {
+      "path": "phase11_crossmodal_gate/runs/geometry/fold0/config.json",
+      "bytes": 3996,
+      "sha256": "095f662256c3f506cb15802a657259a2c7d76b238cdd73dd21c1d84d5b2ed605"
+    },
+    {
+      "path": "phase11_crossmodal_gate/runs/geometry/fold0/fixed_final.pt",
+      "bytes": 146443,
+      "sha256": "d9615d5fb78d39ff8991fcc19381efbe90005dd3472899711fb6e4e8bd918e22"
+    },
+    {
+      "path": "phase11_crossmodal_gate/runs/geometry/fold0/history.json",
+      "bytes": 11172,
+      "sha256": "dbac73997f347b5c7b13a68aa18599247ebf1c9476d13f0b450fee19a88093c7"
+    },
+    {
+      "path": "phase11_crossmodal_gate/runs/geometry/fold0/validation_selected.pt",
+      "bytes": 146619,
+      "sha256": "f4e7fd03479c84b3f40cbb262ff99d5dc7e7f02d7f303944676122288ebbd27a"
+    },
+    {
+      "path": "phase11_crossmodal_gate/runs/geometry/fold1/complete.json",
+      "bytes": 452,
+      "sha256": "68fc83566eadcf4aa5cde71dac53543825bca5d7aa1a0c142963c1584b6f4d6d"
+    },
+    {
+      "path": "phase11_crossmodal_gate/runs/geometry/fold1/config.json",
+      "bytes": 3996,
+      "sha256": "923594810d98b8b2bc9128b059dbb3fd6d1b4501da144782a8963b0709a822ae"
+    },
+    {
+      "path": "phase11_crossmodal_gate/runs/geometry/fold1/fixed_final.pt",
+      "bytes": 146443,
+      "sha256": "727b22d69a7f7ce8a834e05d588ccef18d9182ea8b89069a2c4b6e04755be215"
+    },
+    {
+      "path": "phase11_crossmodal_gate/runs/geometry/fold1/history.json",
+      "bytes": 11184,
+      "sha256": "fd42a3ee0220470d714f121708ab3d11e35f3c415944ba8f521948009fe324f7"
+    },
+    {
+      "path": "phase11_crossmodal_gate/runs/geometry/fold1/validation_selected.pt",
+      "bytes": 146619,
+      "sha256": "8d09e910a4d286be88206592e8b69a288d54b0f9ed1f8efbad2101fcc2351cbf"
+    },
+    {
+      "path": "phase11_crossmodal_gate/runs/geometry/fold2/complete.json",
+      "bytes": 451,
+      "sha256": "476a02a0bb5c10a7912ff3b9871a3ed2e5de76e7aff7c0362977155a1daaacae"
+    },
+    {
+      "path": "phase11_crossmodal_gate/runs/geometry/fold2/config.json",
+      "bytes": 3996,
+      "sha256": "342144f9d8ea0121433dd1d867c3f1ff0c06bd2b7579c2c5360e669eb8a50bc5"
+    },
+    {
+      "path": "phase11_crossmodal_gate/runs/geometry/fold2/fixed_final.pt",
+      "bytes": 146443,
+      "sha256": "32650e420eae2a1d96b39256de9b4ce7eba3dd353cbf5fbf7bd052bb3a1937f2"
+    },
+    {
+      "path": "phase11_crossmodal_gate/runs/geometry/fold2/history.json",
+      "bytes": 11154,
+      "sha256": "8eb3aa9047f9c02fef4950fec64b03a3db5b6f745d7fdfabb1714dc0059d7822"
+    },
+    {
+      "path": "phase11_crossmodal_gate/runs/geometry/fold2/validation_selected.pt",
+      "bytes": 146619,
+      "sha256": "9ebf22502477459ce162ae57dbafab49669685f24ca9a8d37cb89630a144b9fc"
+    },
+    {
+      "path": "phase11_crossmodal_gate/runs/global_rgb/fold0/complete.json",
+      "bytes": 450,
+      "sha256": "84d353083c09e8f415f5a7a454b6e5f5be24b3e1bec45452f5dd537e96b5255a"
+    },
+    {
+      "path": "phase11_crossmodal_gate/runs/global_rgb/fold0/config.json",
+      "bytes": 3998,
+      "sha256": "48924d9f8362f24f67e8ffebaf420d59a319777b38885488fbd2abbe5baf5249"
+    },
+    {
+      "path": "phase11_crossmodal_gate/runs/global_rgb/fold0/fixed_final.pt",
+      "bytes": 146571,
+      "sha256": "1f511a0c3ab122513cdaa0e455a5322a25af99a73ce5625701b9f27d3d3aa3c9"
+    },
+    {
+      "path": "phase11_crossmodal_gate/runs/global_rgb/fold0/history.json",
+      "bytes": 11173,
+      "sha256": "71b06210ffa5618142fd336a19c565fe1268a20890376725db794921bee7b1c2"
+    },
+    {
+      "path": "phase11_crossmodal_gate/runs/global_rgb/fold0/validation_selected.pt",
+      "bytes": 146747,
+      "sha256": "ac4c811064c7423a6344cdd74177e43951670ca9d55a73b20e2f0f83adfc61a9"
+    },
+    {
+      "path": "phase11_crossmodal_gate/runs/global_rgb/fold1/complete.json",
+      "bytes": 451,
+      "sha256": "01545271c336a98ec944632f844ca4d8c3b5a15d06b5872b5c7a5e02016464b7"
+    },
+    {
+      "path": "phase11_crossmodal_gate/runs/global_rgb/fold1/config.json",
+      "bytes": 3998,
+      "sha256": "bb2044332d4e7b9cfdc5a54634bf7fcc999b0228688732161c6b2669d171e5d0"
+    },
+    {
+      "path": "phase11_crossmodal_gate/runs/global_rgb/fold1/fixed_final.pt",
+      "bytes": 146571,
+      "sha256": "369baaa42c8785e604e669881f5826fd59e599b9ada43f141366cc27dea4d7f8"
+    },
+    {
+      "path": "phase11_crossmodal_gate/runs/global_rgb/fold1/history.json",
+      "bytes": 11185,
+      "sha256": "46ef141461efd70a1c40a36d1b0f6f7e8eb7c1ab6c349574f0af6bbc40143c79"
+    },
+    {
+      "path": "phase11_crossmodal_gate/runs/global_rgb/fold1/validation_selected.pt",
+      "bytes": 146747,
+      "sha256": "d8efaa939e644d130fde86d03262587f4af618468a03cd6d059f534a66cf5578"
+    },
+    {
+      "path": "phase11_crossmodal_gate/runs/global_rgb/fold2/complete.json",
+      "bytes": 451,
+      "sha256": "d224a2364a9819c9835d6480b2381a71b17abf90de52d02b243a9f04ea0f61c6"
+    },
+    {
+      "path": "phase11_crossmodal_gate/runs/global_rgb/fold2/config.json",
+      "bytes": 3998,
+      "sha256": "98adaf74ef22c62601cc045b315dafe4872679637ac3e58b95fe739e875c0f90"
+    },
+    {
+      "path": "phase11_crossmodal_gate/runs/global_rgb/fold2/fixed_final.pt",
+      "bytes": 146571,
+      "sha256": "ec1c8c100842cd90ee24f1875aa781725323eedebc1e7261402166593b4ca861"
+    },
+    {
+      "path": "phase11_crossmodal_gate/runs/global_rgb/fold2/history.json",
+      "bytes": 11157,
+      "sha256": "f582feeb2ec768a894c90a1a36438a8fad2cfd0748b100242b92752dae931bb0"
+    },
+    {
+      "path": "phase11_crossmodal_gate/runs/global_rgb/fold2/validation_selected.pt",
+      "bytes": 146747,
+      "sha256": "be24178149584d684e3b4a82be6baa28c36c4f62f847abee6a472610aac92a4e"
+    },
+    {
+      "path": "phase11_crossmodal_gate/runs/local_rgb/fold0/complete.json",
+      "bytes": 451,
+      "sha256": "f8a6e5f139ef6aa2e477c71ea55094f5d6d3d5974a3ad1891b94be78f986737a"
+    },
+    {
+      "path": "phase11_crossmodal_gate/runs/local_rgb/fold0/config.json",
+      "bytes": 3997,
+      "sha256": "a2ba81567a75721cb586f67423907e2549ee19440e593542706b5d1900d157dc"
+    },
+    {
+      "path": "phase11_crossmodal_gate/runs/local_rgb/fold0/fixed_final.pt",
+      "bytes": 146571,
+      "sha256": "888e1074f3e85e43a34eb3a3942d0291551071d5a2d467f23479df7acaaded2c"
+    },
+    {
+      "path": "phase11_crossmodal_gate/runs/local_rgb/fold0/history.json",
+      "bytes": 11153,
+      "sha256": "105fd1b505e672c33d7c4856ba38b8b3e7ce065e30a34817f54001d444a9309b"
+    },
+    {
+      "path": "phase11_crossmodal_gate/runs/local_rgb/fold0/validation_selected.pt",
+      "bytes": 146747,
+      "sha256": "1f5828c313b77dee26d62a4ea8afe52a8cdbc1eb8f3f9a1a85c62808895d2a30"
+    },
+    {
+      "path": "phase11_crossmodal_gate/runs/local_rgb/fold1/complete.json",
+      "bytes": 451,
+      "sha256": "bd8fe9e9bf1d14a4ab7b55ebe9c3348e34d876780e8fd4121695f6a80833b5a9"
+    },
+    {
+      "path": "phase11_crossmodal_gate/runs/local_rgb/fold1/config.json",
+      "bytes": 3997,
+      "sha256": "0744868ea7a58369af622810bb8c623a61388f858e7e529a2eeabebda4507cf7"
+    },
+    {
+      "path": "phase11_crossmodal_gate/runs/local_rgb/fold1/fixed_final.pt",
+      "bytes": 146571,
+      "sha256": "d7a391bb7e99882df6273e47c67437a120e866cb72bf6a999d8fe0a346a60216"
+    },
+    {
+      "path": "phase11_crossmodal_gate/runs/local_rgb/fold1/history.json",
+      "bytes": 11179,
+      "sha256": "bc696780592fea014c01fc5b0ad197b256746c630da5723e38391899ad3d43cf"
+    },
+    {
+      "path": "phase11_crossmodal_gate/runs/local_rgb/fold1/validation_selected.pt",
+      "bytes": 146747,
+      "sha256": "6a02c28ee571ccd110787504c721147a0a2a84da4fb72d8fc7d3df850ad711f1"
+    },
+    {
+      "path": "phase11_crossmodal_gate/runs/local_rgb/fold2/complete.json",
+      "bytes": 451,
+      "sha256": "9a648743ef1c1d9fea6f707f6dfc5b034407727f77f260ae932fda0f4fbc1d1d"
+    },
+    {
+      "path": "phase11_crossmodal_gate/runs/local_rgb/fold2/config.json",
+      "bytes": 3997,
+      "sha256": "df635642dfc494b4c18da041f9989a54fff3f050f971bfa0930a4af34c232a8a"
+    },
+    {
+      "path": "phase11_crossmodal_gate/runs/local_rgb/fold2/fixed_final.pt",
+      "bytes": 146571,
+      "sha256": "6b95d77d1c2e314d4ad5f3f373f8b224d33751ffdf899a7ac99b55a939c094d0"
+    },
+    {
+      "path": "phase11_crossmodal_gate/runs/local_rgb/fold2/history.json",
+      "bytes": 11171,
+      "sha256": "bc8505ed3351d20e7e4ea461aef7ee7d3ef89c167c65a9756fe0c728c0dc33f3"
+    },
+    {
+      "path": "phase11_crossmodal_gate/runs/local_rgb/fold2/validation_selected.pt",
+      "bytes": 146747,
+      "sha256": "8490e5ffbc4e48881315c09fa35a09580276087228e78fc0cdee6deb471aed60"
+    }
+  ]
+}

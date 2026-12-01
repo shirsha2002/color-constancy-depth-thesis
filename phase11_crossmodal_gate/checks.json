@@ -1,0 +1,63 @@
+{
+  "status": "PASS",
+  "training_only": true,
+  "outer_test_scored": false,
+  "capacities": {
+    "geometry": {
+      "allocated": 34020,
+      "active": 34020
+    },
+    "global_rgb": {
+      "allocated": 34052,
+      "active": 34052
+    },
+    "local_rgb": {
+      "allocated": 34052,
+      "active": 34052
+    }
+  },
+  "timings": [
+    {
+      "mode": "geometry",
+      "device": "cpu",
+      "seconds_per_step": 0.06488888334327687
+    },
+    {
+      "mode": "geometry",
+      "device": "xpu",
+      "seconds_per_step": 0.06594935001339763
+    },
+    {
+      "mode": "global_rgb",
+      "device": "cpu",
+      "seconds_per_step": 0.18099196666541198
+    },
+    {
+      "mode": "global_rgb",
+      "device": "xpu",
+      "seconds_per_step": 0.09600383331417106
+    },
+    {
+      "mode": "local_rgb",
+      "device": "cpu",
+      "seconds_per_step": 0.1883320666772003
+    },
+    {
+      "mode": "local_rgb",
+      "device": "xpu",
+      "seconds_per_step": 0.08789891666189457
+    }
+  ],
+  "rgb_cue_response_to_xyz_shuffle": {
+    "global_rgb": 0.17743413150310516,
+    "local_rgb": 0.3510046601295471
+  },
+  "tests": [
+    "shared_six_input_initialization",
+    "finite_cpu_xpu_predictions_gradients_updates",
+    "nonzero_extra_cue_gradients",
+    "permutation_after_updates",
+    "missing_geometry_fallback",
+    "exact_save_reload"
+  ]
+}

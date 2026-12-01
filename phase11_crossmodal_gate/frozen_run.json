@@ -1,0 +1,29 @@
+{
+  "date": "2026-12-01",
+  "models": 9,
+  "modes": [
+    "geometry",
+    "global_rgb",
+    "local_rgb"
+  ],
+  "epochs": 100,
+  "seed_rule": "20261201+fold",
+  "device": "xpu",
+  "suite_timeout_seconds": 2700,
+  "per_model_timeout_seconds": 900,
+  "sources_sha256": {
+    "shared.py": "1e87da7f274a27a51c865853f6bea20bdd91d8b6498e6fea3e2a684f200b35f7",
+    "candidate.py": "ce210067bfba16d626b5f26f3beaa910ccd20c0f9a04434a740914aa1cec1b09",
+    "checks.py": "02d5535d58fffc408ef1eca30af49ae1ac4b1fb071af97e964c5419ea55923d8",
+    "train.py": "325f434665d6a3d11f38daecfd1589c7d8b279956540ba9f75a8e4b56b9b4de7",
+    "run.py": "8214bf06b4fa91c8963c119c0ab23e3a25e1e730d7860bbd79971e1b82d00e28",
+    "analyze.py": "bb12c26a2694fa664542d84d6c8f2a06b25591dd88e571b65b104a521c10383c",
+    "PROTOCOL.md": "00dbef2a3bbb949c9f9578232e30585ec82cddbeab54fb62be8e4b27ba4cb0a2",
+    "LITERATURE.md": "25d701536040a18b6fdaa59e19d8f0bfaaf08c8dc3015d977064c66ac7748bd3"
+  },
+  "checks_sha256": "0184e57930de55c23dde8b7d900c938679e61feadf06e8e4f5c2a1862387266a",
+  "source_manifest_sha256": "1b1503bac40543a0c8a1723e4e644dfd786e3a8d9b36a757a46936f5c2b9c6d4",
+  "historical_evaluation_sha256": "c05627343acbf19e4e7eaf1a6a450e764242c4916ceb8f1f2fe736fa33e34462",
+  "paid_compute": false,
+  "previous_benchmark_exposure": true
+}
