@@ -1,0 +1,36 @@
+{
+  "status": "PASS",
+  "post_hoc_diagnostic": true,
+  "outer_test_inference": false,
+  "source_sha256": "2087ca672ecc8f1d2a8f4fca05b2f1b8ce80fa2a9af32cd72d063827d8ff82fc",
+  "rows": [
+    {
+      "fold": 0,
+      "subset": "training",
+      "captures": 16,
+      "max_gate_difference": 1.1920928955078125e-07,
+      "rgb_unchanged": true,
+      "geometry_set_unchanged": true,
+      "gate_follows_geometry_permutation": true
+    },
+    {
+      "fold": 1,
+      "subset": "training",
+      "captures": 16,
+      "max_gate_difference": 1.1920928955078125e-07,
+      "rgb_unchanged": true,
+      "geometry_set_unchanged": true,
+      "gate_follows_geometry_permutation": true
+    },
+    {
+      "fold": 2,
+      "subset": "training",
+      "captures": 16,
+      "max_gate_difference": 1.1920928955078125e-07,
+      "rgb_unchanged": true,
+      "geometry_set_unchanged": true,
+      "gate_follows_geometry_permutation": true
+    }
+  ],
+  "interpretation": "A geometry-only gate is permutation-equivariant in XYZ even when RGB is held fixed. Its weights do not independently detect that XYZ has been assigned to the wrong RGB points. This is an input-information limitation, not proof of accuracy or calibrated reliability."
+}

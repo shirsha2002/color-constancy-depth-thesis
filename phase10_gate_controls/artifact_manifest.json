@@ -1,0 +1,120 @@
+{
+  "models": 4,
+  "checkpoints": 9,
+  "training_files": 22,
+  "archive": "phase10_gate_controls/artifacts/Phase10_Control_Feasibility_Models.zip",
+  "bytes": 1205135,
+  "sha256": "c1a3d802c18987aff63e26e14196ba28e12bb89e62ccc670a4704c725352886b",
+  "files": [
+    {
+      "path": "phase10_gate_controls/runs/constant_100/fold0/complete.json",
+      "bytes": 454,
+      "sha256": "1f4cc830f1e26b542f4714d0631d2ae3b7faf15dc014a9bdb81a461e2cf59ef0"
+    },
+    {
+      "path": "phase10_gate_controls/runs/constant_100/fold0/config.json",
+      "bytes": 3999,
+      "sha256": "6525aa30af1609e374072a9d2f83f2e37d190d60db1601c2dc939ccc3b0b92a7"
+    },
+    {
+      "path": "phase10_gate_controls/runs/constant_100/fold0/fixed_final.pt",
+      "bytes": 145032,
+      "sha256": "f086a82423ab9fbe34f7a0fa77288171f0167ab7f34fa37281805960f93cc1f8"
+    },
+    {
+      "path": "phase10_gate_controls/runs/constant_100/fold0/history.json",
+      "bytes": 15553,
+      "sha256": "6923016d1ff4780ee745997bf9a8532593b6f73791f3ce3e0cc2c1bc03eef308"
+    },
+    {
+      "path": "phase10_gate_controls/runs/constant_100/fold0/validation_selected.pt",
+      "bytes": 145184,
+      "sha256": "925826dbd05067d3c1512ce33737bca23510a58bd8cf743f1d204cba07a781f2"
+    },
+    {
+      "path": "phase10_gate_controls/runs/constant_100/fold1/complete.json",
+      "bytes": 455,
+      "sha256": "75380a291a265c908f16ed07dd83ced5d0efe9751284a50bdc0cf18ce4f46966"
+    },
+    {
+      "path": "phase10_gate_controls/runs/constant_100/fold1/config.json",
+      "bytes": 3999,
+      "sha256": "747bcd569921e6e7124fb3e0a8185c2905921b3046881a796b61263202ecc76c"
+    },
+    {
+      "path": "phase10_gate_controls/runs/constant_100/fold1/fixed_final.pt",
+      "bytes": 145032,
+      "sha256": "f0885e7b5388079b029f5f41a6a51482bb282fc9431330a3ddede7f798b9cccd"
+    },
+    {
+      "path": "phase10_gate_controls/runs/constant_100/fold1/history.json",
+      "bytes": 15560,
+      "sha256": "09e85b3cfe3761a1ad18b0797b639143ecd1d7efeb067f4f8d24d82367234963"
+    },
+    {
+      "path": "phase10_gate_controls/runs/constant_100/fold1/validation_selected.pt",
+      "bytes": 145184,
+      "sha256": "b892f62c4a9fed0fc7059895e96d5b574c222aaa7f41b4dbe387a19674150efc"
+    },
+    {
+      "path": "phase10_gate_controls/runs/constant_100/fold2/complete.json",
+      "bytes": 454,
+      "sha256": "82f175d5f1958628edf915d5db0fa5892008576c6bca14bf6ef6e7a9cb80cebd"
+    },
+    {
+      "path": "phase10_gate_controls/runs/constant_100/fold2/config.json",
+      "bytes": 3999,
+      "sha256": "cd0eac0a1f94ce98e432b94fe3300aae018d7e583917a448afcbf66c5f03f3f4"
+    },
+    {
+      "path": "phase10_gate_controls/runs/constant_100/fold2/fixed_final.pt",
+      "bytes": 145032,
+      "sha256": "7f5235327589883f8b2c965d4dd58f0acc47920d6a32c456885de503b7665c1f"
+    },
+    {
+      "path": "phase10_gate_controls/runs/constant_100/fold2/history.json",
+      "bytes": 15560,
+      "sha256": "6d7f95c057c96bdd562437e95bf294a1df1e1ecbb7b853948c4283d92617cccd"
+    },
+    {
+      "path": "phase10_gate_controls/runs/constant_100/fold2/validation_selected.pt",
+      "bytes": 145184,
+      "sha256": "344a1ae0445f4ca41720f38c4a719ad43a3a0fc0a9601b7005240bd19397cefc"
+    },
+    {
+      "path": "phase10_gate_controls/runs/learned_1000/fold0/complete.json",
+      "bytes": 544,
+      "sha256": "3118412ff720085cc0a2a238827e06365b20349278769388fbc6c8e55c214924"
+    },
+    {
+      "path": "phase10_gate_controls/runs/learned_1000/fold0/config.json",
+      "bytes": 3999,
+      "sha256": "ce9d7d6ac0a45deb57780d4057b8f6b85f83fb06e3e63cab3df1d56d5a933fc5"
+    },
+    {
+      "path": "phase10_gate_controls/runs/learned_1000/fold0/epoch100.pt",
+      "bytes": 146377,
+      "sha256": "4d915be48241ab6ed70459ae80f9b316636e1b6afb5e9a775f804764a7c9ebd5"
+    },
+    {
+      "path": "phase10_gate_controls/runs/learned_1000/fold0/first100_parity.json",
+      "bytes": 81,
+      "sha256": "00adab31540530e2b238f70a1e826454df5c773ba99d3b7b6fa820fab111c050"
+    },
+    {
+      "path": "phase10_gate_controls/runs/learned_1000/fold0/fixed_final.pt",
+      "bytes": 146443,
+      "sha256": "8be8ffbb9e9e06e7ae03c0b498a9cfa7b519213703f326199c774abd20f8861c"
+    },
+    {
+      "path": "phase10_gate_controls/runs/learned_1000/fold0/history.json",
+      "bytes": 113491,
+      "sha256": "da8c0330e6cd7f05a5c354148ede5dd902404545b8745333f2f284b04218aa65"
+    },
+    {
+      "path": "phase10_gate_controls/runs/learned_1000/fold0/validation_selected.pt",
+      "bytes": 146619,
+      "sha256": "9c077fc117b138e1e63e1d93ee059810a7c9a253f63b1e73669a263f6e5f0565"
+    }
+  ]
+}

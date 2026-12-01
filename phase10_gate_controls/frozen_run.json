@@ -1,0 +1,21 @@
+{
+  "date": "2026-12-01",
+  "models": 4,
+  "device": "xpu",
+  "paid_compute": false,
+  "source_sha256": {
+    "common.py": "9fc10ee40252f20b6cd85e5503d1b637a6b06e672712fb490027a5bfb1e0bd80",
+    "diagnose.py": "7107c95c36de2b60491a6ed6fce3bea1a005418259f2d9b96e874e3dfddcba3c",
+    "train.py": "bbfe533dd86d47d6b46b3d8edac762985854b1e4f6148ec9e2c6e99fe12c94e7",
+    "run.py": "842fe5cdd63f6bfebd3d028e025a860029cfa94adc2757a8f000d771cec3e499",
+    "analyze.py": "3cf4da648738bd59137803230e5fdfbabb9321f2024cb0f35159d76ce92a8f86",
+    "PROTOCOL.md": "b1789735db192feaceb2953797b655526a9302b894a962fa8b6320f26ffa1c75"
+  },
+  "diagnostics_sha256": "52151376dfa10f120296d204db3f4382c5e9bf469e6e87126c3419fe9f81ca6a",
+  "historical_predictions_sha256": "f44a09a748cf88cc16c074ec4c9f0400c29e9b43846cc63913c660edaa685e51",
+  "historical_audit_sha256": "4dee9ea03df39e39ab66fa04ac8667e88feb323a6cecf54d45291a24dd3abec2",
+  "historical_evaluation_manifest_sha256": "c05627343acbf19e4e7eaf1a6a450e764242c4916ceb8f1f2fe736fa33e34462",
+  "constant_epochs": 100,
+  "feasibility_epochs": 1000,
+  "suite_timeout_seconds": 3000
+}

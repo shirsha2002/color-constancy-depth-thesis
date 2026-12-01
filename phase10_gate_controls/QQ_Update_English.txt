@@ -1,0 +1,9 @@
+Professor, I have completed the next controlled follow-up on my local Intel GPU.
+
+I trained three constant-gate controls for 100 epochs across the official ETH3D folds, and one learned-gate model for 1000 epochs as a training/validation feasibility check. The constant control scored 2.5616 degrees on clean held-out inputs, versus 2.5740 for the earlier learned gate. All declared comparison intervals include zero, so an advantage from the input-dependent gate remains unestablished.
+
+The longer run reduced fold-0 validation error from 1.8333 degrees at epoch 100 to 1.6498 at epoch 1000, with the best validation score at epoch 206. This is validation-only evidence, not a new test result. Its first 100 epochs reproduce the previous model weights exactly. All nine new checkpoints and 1950 new test-error rows passed independent checks.
+
+I also identified a limitation: geometry-only gate cues cannot directly detect incorrect RGB/XYZ correspondence. I am preparing the next cue-mechanism and matched repeated-seed study rather than claiming a successful new algorithm yet. No cloud GPU was needed for this follow-up.
+
+For the next milestone, could we confirm how this illumination-estimation module should connect to the registered monocular-depth thesis scope?

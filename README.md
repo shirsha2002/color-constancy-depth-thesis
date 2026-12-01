@@ -3,6 +3,28 @@
 Undergraduate thesis project by **Shirsha Mitra**, student ID **2023521460130**,
 Sichuan University.
 
+## Latest research follow-up 1 December 2026
+
+The [gate-control extension](phase10_gate_controls/RESULTS.md) completed four
+additional local-Intel-GPU runs: three 100-epoch scalar-gate controls and one
+1000-epoch learned-gate validation-only feasibility run. Constant-gate clean
+test error was 2.5616 degrees versus historical learned-gate 2.5740; all four
+declared control-comparison intervals include zero. A reliability-gating gain
+is still not established.
+
+The longer model's fold-0 validation error was 1.8333 degrees at epoch 100 and
+1.6498 at epoch 1000, with best validation 1.5424 at epoch 206. It has no new
+outer-test score. The first 100 epochs exactly reproduce the earlier weights
+and training losses. Do not compare this validation score with held-out scores.
+
+[Independent verification](phase10_gate_controls/independent_verification.json)
+checked all nine new checkpoints, 390 exact clean test re-inferences and 1950
+new test error scores. All original frozen study sources remain unchanged.
+The [model and training-record ZIP](phase10_gate_controls/artifacts/Phase10_Control_Feasibility_Models.zip)
+adds these four runs to the historical 90-model release. No Modal or external
+server job was launched. Read the [next milestone](phase10_gate_controls/NEXT_STEPS.md)
+for the cue-mechanism limitations and the unlaunched longer-study scenario.
+
 ## Download the latest thesis and presentation files
 
 Updated 29 November 2026. Start with the [file and presentation guide](FRIEND_START_HERE.md).

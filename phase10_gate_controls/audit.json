@@ -1,0 +1,50 @@
+{
+  "status": "PASS",
+  "new_models": 4,
+  "new_control_test_predictions": 1950,
+  "constant_checkpoint_selections": [
+    {
+      "fold": 0,
+      "selection": "fixed_final",
+      "gate": 0.5058442950248718,
+      "epoch": 100
+    },
+    {
+      "fold": 0,
+      "selection": "validation_selected",
+      "gate": 0.5056828260421753,
+      "epoch": 93
+    },
+    {
+      "fold": 1,
+      "selection": "fixed_final",
+      "gate": 0.5080220103263855,
+      "epoch": 100
+    },
+    {
+      "fold": 1,
+      "selection": "validation_selected",
+      "gate": 0.5080459713935852,
+      "epoch": 99
+    },
+    {
+      "fold": 2,
+      "selection": "fixed_final",
+      "gate": 0.5057719349861145,
+      "epoch": 100
+    },
+    {
+      "fold": 2,
+      "selection": "validation_selected",
+      "gate": 0.5057099461555481,
+      "epoch": 99
+    }
+  ],
+  "checkpoint_hashes_verified": 9,
+  "independent_acos_atan2_agreement": true,
+  "same_xpu_reload_predictions_exact": true,
+  "legacy_first100_epoch_weights_exact": true,
+  "legacy_source_hashes_unchanged": true,
+  "longer_run_outer_test_scored": false,
+  "paid_compute": false
+}

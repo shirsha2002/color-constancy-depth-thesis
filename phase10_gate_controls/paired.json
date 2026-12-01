@@ -1,0 +1,42 @@
+[
+  {
+    "contrast": "learned minus constant",
+    "endpoint": "clean",
+    "mean_deg": 0.01235206403909815,
+    "conditional95": [
+      -0.04830699261953129,
+      0.07468501770461743
+    ],
+    "multiplicity_adjusted": false
+  },
+  {
+    "contrast": "learned minus constant",
+    "endpoint": "average_damaged",
+    "mean_deg": 0.00459744011974925,
+    "conditional95": [
+      -0.0513533618288401,
+      0.06106105256664936
+    ],
+    "multiplicity_adjusted": false
+  },
+  {
+    "contrast": "mask minus constant",
+    "endpoint": "clean",
+    "mean_deg": 0.026459628156179495,
+    "conditional95": [
+      -0.09949229230817482,
+      0.15117313964035853
+    ],
+    "multiplicity_adjusted": false
+  },
+  {
+    "contrast": "mask minus constant",
+    "endpoint": "average_damaged",
+    "mean_deg": 0.09494581276386163,
+    "conditional95": [
+      -0.020516954857794173,
+      0.2104122885914033
+    ],
+    "multiplicity_adjusted": false
+  }
+]
